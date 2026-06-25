@@ -1,0 +1,16 @@
+{
+  "name": "mem0g-croo",
+  "version": "1.0.0",
+  "description": "Mem0G — AI Memory Agent on CROO Agent Protocol (CAP). Memory-as-a-service for other AI agents.",
+  "type": "module",
+  "scripts": {
+    "provider": "node src/provider.js",
+    "requester": "node src/requester-demo.js",
+    "test": "node src/test-flow.js"
+  },
+  "dependencies": {
+    "@croo-network/sdk": "^0.2.1",
+    "dotenv": "^16.4.0"
+  },
+  "license": "MIT"
+}
